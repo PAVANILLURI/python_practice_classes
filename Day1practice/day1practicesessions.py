@@ -1,5 +1,5 @@
 #task1. Student Information Display 
-'''print("Student Information Display ")
+print("Student Information Display ")
 student_name="pavan"
 student_age=22
 student_qulification="MCA"
@@ -47,7 +47,7 @@ print("Name:", Name)
 print("age :", age)
 print("qulification :",qulification)
 print("course :", course_name)
-print("location:", location)'''
+print("location:", location)
 
 #4. Shopping Bill Generator 
 #Question: Write a Python program to generate a shopping bill for five products. 
